@@ -1,0 +1,74 @@
+\documentclass{article}
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb,mathtools,amsthm}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+
+% Keep exactly one mode active.
+\usepackage{icml2026}             % anonymous submission
+% \usepackage[preprint]{icml2026} % public preprint
+% \usepackage[accepted]{icml2026} % camera-ready after acceptance
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\icmltitlerunning{A Short Running Title}
+
+\begin{document}
+
+\twocolumn[
+  \icmltitle{Your Paper Title: A Clear Statement of the Main Contribution}
+
+  % Author details are automatically hidden in anonymous submission mode.
+  \begin{icmlauthorlist}
+    \icmlauthor{First Author}{univ}
+    \icmlauthor{Second Author}{univ}
+  \end{icmlauthorlist}
+
+  \icmlaffiliation{univ}{Department, Institution, City, Country}
+  \icmlcorrespondingauthor{First Author}{author@example.com}
+  \icmlkeywords{machine learning, reproducibility, your topic}
+  \vskip 0.3in
+]
+
+% Required even when the braces are empty.
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+State the problem, the key idea, the strongest evidence, and the main
+conclusion in one self-contained paragraph of roughly four to six sentences.
+Keep every claim aligned with a reported experiment or theorem.
+\end{abstract}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_method}
+\input{sections/04_experiments}
+\input{sections/05_limitations_conclusion}
+
+\section*{Impact Statement}
+Discuss the potential positive and negative societal consequences of the work,
+along with relevant mitigations. Replace this placeholder before submission.
+
+% Add acknowledgements only for the accepted version; never reveal identity in
+% the anonymous submission.
+% \section*{Acknowledgements}
+% Add funding and acknowledgements here for the camera-ready paper.
+
+\bibliography{references}
+\bibliographystyle{icml2026}
+
+\newpage
+\appendix
+\onecolumn
+\input{sections/appendix}
+
+\end{document}

@@ -1,0 +1,67 @@
+\documentclass{article}
+
+% Keep exactly one mode active. Other 2026 track options include position,
+% eandd, creativeai, education, sglblindworkshop, and dblblindworkshop.
+\usepackage[main]{neurips_2026}              % anonymous Main Track submission
+% \usepackage[preprint]{neurips_2026}        % public preprint
+% \usepackage[main,final]{neurips_2026}      % camera-ready after acceptance
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{hyperref}
+\usepackage{url}
+\usepackage{booktabs}
+\usepackage{amsmath,amsfonts,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+
+\title{Your Paper Title: A Clear Statement of the Main Contribution}
+
+% Author details are automatically hidden in anonymous submission mode.
+\author{%
+  First Author \\
+  Department, Institution \\
+  City, Country \\
+  \texttt{author@example.com}
+  \And
+  Second Author \\
+  Department, Institution \\
+  City, Country \\
+  \texttt{coauthor@example.com}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+State the problem, the key idea, the strongest evidence, and the main
+conclusion in one self-contained paragraph. Keep every claim aligned with a
+reported experiment or theorem.
+\end{abstract}
+
+\input{sections/01_introduction}
+\input{sections/02_related_work}
+\input{sections/03_method}
+\input{sections/04_experiments}
+\input{sections/05_limitations_conclusion}
+
+\begin{ack}
+Add acknowledgements, funding, and competing-interest disclosures here. The
+official style hides this environment in anonymous submission mode.
+\end{ack}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\input{sections/appendix}
+
+\newpage
+\input{checklist}
+
+\end{document}

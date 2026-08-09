@@ -1,0 +1,23 @@
+# LaTeX build products
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Generated PDFs (source templates stay in Git)
+main.pdf
+
+# Editor / OS files
+.DS_Store
+*.swp
+*.swo
